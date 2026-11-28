@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>اسم المعرض | سيارات للبيع (نموذج تجريبي)</title>
+<meta name="description" content="نموذج تجريبي لموقع معرض سيارات: قائمة السيارات مع فلاتر وزر واتساب لكل سيارة.">
+<meta name="theme-color" content="#0b0c10">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0c10;--s:#14161d;--s2:#1b1e27;--ink:#f3f4f7;--mut:#9aa0b0;--line:#262a36;--a:#d4a64a;--a2:#f1d089;--wa:#22c55e;--e:cubic-bezier(.22,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Cairo","Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;padding-bottom:84px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+.w{max-width:1160px;margin:auto;padding:0 20px}
+.demo{background:var(--a);color:#1a1405;text-align:center;font-size:13px;padding:6px 14px;font-weight:600}
+header{position:sticky;top:0;z-index:40;background:rgba(11,12,16,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.hb{display:flex;align-items:center;justify-content:space-between;height:60px;gap:14px}
+.lg{font-weight:900;font-size:21px;letter-spacing:-.3px}.lg i{color:var(--a);font-style:normal}
+nav{display:flex;gap:22px;color:var(--mut);font-size:15px}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 26px;border-radius:26px;font-weight:700;font-size:16px;transition:transform .25s var(--e),background .25s}
+.btn:active{transform:scale(.97)}.sm{height:40px;padding:0 18px;font-size:14px}
+.g{background:var(--wa);color:#fff}.g:hover{background:#16a34a}
+.o{border:1.5px solid #3a3f50;color:var(--ink)}.o:hover{border-color:var(--a);color:var(--a)}
+.gold{background:linear-gradient(120deg,var(--a),var(--a2));color:#1a1405}
+.hero{padding:76px 0 40px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto 50% -200px auto;transform:translateX(50%);width:900px;height:500px;background:radial-gradient(ellipse,rgba(212,166,74,.22),transparent 65%)}
+.eb{color:var(--a);font-weight:700;font-size:16px;position:relative}
+h1{font-size:clamp(42px,8.6vw,108px);line-height:1.03;font-weight:900;letter-spacing:-2px;margin:10px 0 14px;position:relative}
+h1 span{background:linear-gradient(120deg,var(--a),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:clamp(17px,2.4vw,23px);max-width:620px;margin:auto;position:relative}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px;position:relative}
+.hc{width:min(86vw,760px);margin:34px auto 0;position:relative;transform:translateY(calc(var(--s,0)*-24px));will-change:transform}
+.sec{padding:70px 0 10px}.sec h2{font-size:clamp(30px,4.8vw,52px);font-weight:900;line-height:1.12;letter-spacing:-.5px}.sub{color:var(--mut);font-size:17px;margin-top:6px}
+.fl{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 8px;align-items:center}
+.fl select,.fl input{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:10px 14px;outline:0;min-width:0;font-size:15px}
+.fl select:focus,.fl input:focus{border-color:var(--a)}
+.fl .c{margin-inline-start:auto;color:var(--mut);font-size:14px}
+.gr{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.cr{background:var(--s);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:transform .45s var(--e),border-color .3s}
+.cr:hover{transform:translateY(-6px);border-color:#3a3f50}
+.im{aspect-ratio:16/10;background:linear-gradient(160deg,#20242f,#12141b);display:grid;place-items:center;position:relative}
+.im svg{width:78%;transition:transform .6s var(--e)}.cr:hover .im svg{transform:scale(1.05) translateX(-6px)}
+.im .tg{position:absolute;top:12px;inset-inline-start:12px;font-size:11px;background:rgba(255,255,255,.08);border-radius:10px;padding:2px 10px;color:var(--mut)}
+.bd{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.bd small{color:var(--a);font-weight:700}.bd h3{font-size:21px;line-height:1.3}
+.sp{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.sp span{font-size:12px;background:var(--s2);border-radius:10px;padding:2px 10px;color:var(--mut)}
+.pz{border:1.5px dashed #5b5030;color:var(--a2);display:inline-block;border-radius:12px;padding:0 12px;font-weight:700;margin-bottom:14px;align-self:flex-start}
+.bd .btn{margin-top:auto;width:100%}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:50px 0}
+.fe{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.fe div{background:var(--s);border:1px solid var(--line);border-radius:24px;padding:26px}.fe b{font-size:19px;display:block}.fe p{color:var(--mut);font-size:15px}
+.loc{margin-top:28px;background:var(--s);border:1px solid var(--line);border-radius:26px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:20px}.loc p{color:var(--mut)}.mp{border-radius:18px;background:linear-gradient(135deg,#1b1e27,#242836);min-height:140px;display:grid;place-items:center;color:var(--mut);font-weight:700}
+footer{margin-top:70px;padding:28px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13px;text-align:center}
+.bar{position:fixed;inset-inline:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 20px calc(10px + env(safe-area-inset-bottom));background:rgba(11,12,16,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line)}.bar .btn{flex:1}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s var(--e),transform .8s var(--e);transition-delay:var(--d,0ms)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){nav{display:none}.gr{grid-template-columns:repeat(2,1fr);gap:12px}.fe,.loc{grid-template-columns:1fr}.hero{padding:44px 0 24px}.sec{padding-top:52px}.bd{padding:14px}.bd h3{font-size:17px}.fl select,.fl input{flex:1 1 40%}.fl .c{flex:1 1 100%;margin:0}.sp span{font-size:11px}}
+@media(max-width:560px){.gr{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hc{transform:none}}
+</style>
+<script>window.va=window.va||function(){(window.va.q=window.va.q||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<!-- CONFIG: ضع رقم واتساب المعرض في WA (صيغة دولية بدون +) وعدّل مصفوفة C بالسيارات الحقيقية. -->
+<div class="demo">نموذج تجريبي · السيارات والأسماء والأسعار أماكن محجوزة وبتتغير ببيانات المعرض</div>
+<header><div class="w hb"><a class="lg" href="#">اسم<i>.</i>المعرض</a><nav><a href="#cars">السيارات</a><a href="#why">ليه إحنا</a><a href="#loc">الزيارة</a></nav><a class="btn g sm" data-wa="السلام عليكم، عايز أسأل عن سيارة">واتساب</a></div></header>
+<main>
+<section class="hero"><div class="w"><p class="eb">معرض سيارات</p><h1>اختار سيارتك.<br><span>بثقة.</span></h1><p class="lead">تصفح السيارات المتاحة، وابعت استفسارك على واتساب في ثواني.</p><div class="cta"><a class="btn gold" href="#cars">شوف السيارات</a><a class="btn g" data-wa="السلام عليكم، عايز أسأل عن سيارة">كلمنا على واتساب</a></div><div class="hc" id="hc"></div></div></section>
+<section class="sec" id="cars"><div class="w"><h2 class="rv">السيارات المتاحة</h2><p class="sub rv">قائمة تجريبية. المعرض بيضيف سياراته وصورها وأسعارها.</p>
+<div class="fl"><input id="q" placeholder="ابحث بالاسم" aria-label="بحث"><select id="fb" aria-label="الماركة"></select><select id="ft" aria-label="النوع"></select><select id="fg" aria-label="ناقل الحركة"></select><select id="fs" aria-label="الترتيب"><option value="">الأحدث</option><option value="y">السنة: الأحدث</option><option value="k">الكيلومترات: الأقل</option></select><span class="c" id="ct"></span></div>
+<div class="gr" id="gr"></div></div></section>
+<section class="sec" id="why"><div class="w"><h2 class="rv">ليه إحنا</h2><div class="fe"><div class="rv"><b>فحص قبل البيع</b><p>اكتب هنا سياسة الفحص الحقيقية للمعرض.</p></div><div class="rv" style="--d:100ms"><b>تقسيط وتمويل</b><p>اكتب هنا خيارات التمويل المتاحة إن وجدت.</p></div><div class="rv" style="--d:200ms"><b>استبدال سيارتك</b><p>اكتب هنا شروط الاستبدال إن وجدت.</p></div></div></div></section>
+<section class="sec" id="loc"><div class="w"><h2 class="rv">زورنا</h2><div class="loc"><div><h3>العنوان والمواعيد</h3><p>العنوان: مكان محجوز<br>المواعيد: مكان محجوز</p><p style="margin-top:14px"><a class="btn g sm" data-wa="السلام عليكم، عايز أحجز موعد معاينة">احجز معاينة</a></p></div><div class="mp">مكان الخريطة</div></div></div></section>
+</main>
+<footer><div class="w">نموذج تجريبي للعرض فقط. البيانات والصور والأسعار الحقيقية تضيفها إدارة المعرض.</div></footer>
+<div class="bar"><a class="btn g" data-wa="السلام عليكم، عايز أسأل عن سيارة">واتساب</a><a class="btn o" href="#cars">السيارات</a></div>
+<script>
+(function(){
+var WA="";
+var C=[["ماركة أ","طراز ١","سيدان",2022,"أوتوماتيك","بنزين",38000,"#7a8cff"],["ماركة ب","طراز ٢","SUV",2021,"أوتوماتيك","بنزين",52000,"#d4a64a"],["ماركة ج","طراز ٣","هاتشباك",2023,"مانوال","بنزين",12000,"#ff7a7a"],["ماركة أ","طراز ٤","SUV",2020,"أوتوماتيك","ديزل",76000,"#5fd0a8"],["ماركة د","طراز ٥","سيدان",2019,"مانوال","بنزين",91000,"#b0b6c8"],["ماركة ب","طراز ٦","هاتشباك",2022,"أوتوماتيك","هايبرد",29000,"#a78bfa"],["ماركة ج","طراز ٧","SUV",2023,"أوتوماتيك","بنزين",8000,"#f59e0b"],["ماركة د","طراز ٨","سيدان",2021,"أوتوماتيك","بنزين",47000,"#38bdf8"],["ماركة أ","طراز ٩","كروس أوفر",2022,"أوتوماتيك","بنزين",33000,"#f472b6"]];
+function car(c,w){return'<svg viewBox="0 0 300 120" aria-hidden="true"><defs><linearGradient id="c'+w+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+c+'"/><stop offset="1" stop-color="#1a1d28"/></linearGradient></defs><ellipse cx="150" cy="108" rx="130" ry="8" fill="#000" opacity=".4"/><path d="M20 84c0-10 8-16 18-18l34-6 30-26c4-4 10-6 16-6h50c8 0 14 3 20 8l26 22 40 6c10 2 16 8 16 18v8c0 4-3 6-6 6h-20a24 24 0 00-48 0H108a24 24 0 00-48 0H26c-4 0-6-2-6-6z" fill="url(#c'+w+')"/><path d="M96 58l22-20c3-3 6-4 10-4h44c5 0 9 2 13 5l20 19z" fill="#0d1018" opacity=".75"/><circle cx="84" cy="98" r="19" fill="#0d1018"/><circle cx="84" cy="98" r="8" fill="#9aa0b0"/><circle cx="222" cy="98" r="19" fill="#0d1018"/><circle cx="222" cy="98" r="8" fill="#9aa0b0"/></svg>'}
+var $=function(s){return document.querySelector(s)};
+function uniq(i){return C.map(function(c){return c[i]}).filter(function(v,k,a){return a.indexOf(v)===k})}
+function opt(id,l,i){$(id).innerHTML='<option value="">'+l+'</option>'+uniq(i).map(function(v){return"<option>"+v+"</option>"}).join("")}
+opt("#fb","كل الماركات",0);opt("#ft","كل الأنواع",2);opt("#fg","كل ناقلات الحركة",4);
+function wa(t){return"https://wa.me/"+WA+"?text="+encodeURIComponent(t)}
+function render(){var q=$("#q").value.trim(),b=$("#fb").value,t=$("#ft").value,g=$("#fg").value,s=$("#fs").value;
+var r=C.map(function(c,i){return{c:c,i:i}}).filter(function(x){var c=x.c;return(!b||c[0]===b)&&(!t||c[2]===t)&&(!g||c[4]===g)&&(!q||(c[0]+" "+c[1]).indexOf(q)>-1)});
+if(s==="y")r.sort(function(a,b){return b.c[3]-a.c[3]});if(s==="k")r.sort(function(a,b){return a.c[6]-b.c[6]});
+$("#ct").textContent=r.length+" سيارة";
+$("#gr").innerHTML=r.length?r.map(function(x,k){var c=x.c,n=c[0]+" "+c[1]+" "+c[3];return'<article class="cr rv" style="--d:'+(k%3)*70+'ms"><div class="im"><span class="tg">صورة تجريبية</span>'+car(c[7],x.i)+'</div><div class="bd"><small>'+c[2]+'</small><h3>'+n+'</h3><div class="sp"><span>'+c[4]+'</span><span>'+c[5]+'</span><span>'+c[6].toLocaleString("en-US")+' كم</span></div><span class="pz">اسأل عن السعر</span><a class="btn g sm" data-wa="السلام عليكم، عايز أسأل عن '+n+'">اسأل على واتساب</a></div></article>'}).join(""):'<div class="empty">مفيش سيارات بالفلتر ده.</div>';
+document.querySelectorAll("#gr [data-wa]").forEach(bind);rv()}
+function bind(a){a.href=wa(a.dataset.wa);a.target="_blank";a.rel="noopener";a.onclick=function(){if(window.va)try{va("event",{name:"wa_click"})}catch(_){}}}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{rootMargin:"0px 0px -6% 0px"});function rv(){document.querySelectorAll(".rv:not(.in)").forEach(function(x){io.observe(x)})}
+["#q","#fb","#ft","#fg","#fs"].forEach(function(s){$(s).addEventListener("input",render)});
+$("#hc").innerHTML=car("#d4a64a","h");
+document.querySelectorAll("[data-wa]").forEach(bind);render();
+var tk=0;addEventListener("scroll",function(){if(!tk){tk=1;requestAnimationFrame(function(){$("#hc").style.setProperty("--s",Math.min(1,scrollY/500));tk=0})}},{passive:true});
+})();
+</script>
+</body>
+</html>
